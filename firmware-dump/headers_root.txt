@@ -1,0 +1,6 @@
+HTTP/1.1 200 OK
+Connection: close
+Content-Type: text/html
+X-Token: 8ACAEF64AC6A80B0
+Cache-Control: max-age=604800
+

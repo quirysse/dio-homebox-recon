@@ -1,0 +1,7 @@
+HTTP/1.1 200 OK
+Connection: close
+Content-Type: text/javascript
+X-Token: 8ACAEF64AC6A80B0
+Content-Encoding: gzip
+Cache-Control: max-age=604800
+

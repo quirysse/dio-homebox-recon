@@ -1,0 +1,25 @@
+{
+  "data": {
+    "scene": {
+      "sid": 2,
+      "en": 1,
+      "day": "0111110",
+      "hr": 99,
+      "mt": 99,
+      "tg": 0,
+      "tp": 3,
+      "em": 0,
+      "dt": "0000000000000000",
+      "name": "01-Ouvrir_rue"
+    },
+    "actions": [
+      {
+        "devid": "AABB000101",
+        "action": 9,
+        "data": ""
+      }
+    ]
+  },
+  "error": 0,
+  "message": "SUCCESS"
+}

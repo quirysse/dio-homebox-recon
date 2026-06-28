@@ -1,0 +1,60 @@
+{
+  "data": {
+    "scene": {
+      "sid": 10,
+      "en": 0,
+      "day": "1111111",
+      "hr": 99,
+      "mt": 99,
+      "tg": 0,
+      "tp": 0,
+      "em": 0,
+      "dt": "0000000000000000",
+      "name": "07_-_Ouvrir_Volets"
+    },
+    "actions": [
+      {
+        "devid": "AABB000101",
+        "action": 9,
+        "data": ""
+      },
+      {
+        "devid": "AABB000301",
+        "action": 9,
+        "data": ""
+      },
+      {
+        "devid": "AABB000201",
+        "action": 9,
+        "data": ""
+      },
+      {
+        "devid": "AABB000401",
+        "action": 9,
+        "data": ""
+      },
+      {
+        "devid": "AABB000601",
+        "action": 9,
+        "data": ""
+      },
+      {
+        "devid": "AABB000701",
+        "action": 9,
+        "data": ""
+      },
+      {
+        "devid": "AABB000801",
+        "action": 9,
+        "data": ""
+      },
+      {
+        "devid": "AABB000501",
+        "action": 9,
+        "data": ""
+      }
+    ]
+  },
+  "error": 0,
+  "message": "SUCCESS"
+}

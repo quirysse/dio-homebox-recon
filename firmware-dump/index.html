@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title data-lang="true">easylink</title>
+				<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+		<!-- mobile app metas -->
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<!-- disable webapp capable mode to solve iOS7 problem -->
+		<!--<meta name="apple-mobile-web-app-capable" content="yes" />-->
+		<!--<meta name="apple-mobile-web-app-status-bar-style" content="black">-->
+		<!--<meta name="apple-touch-fullscreen" content="yes">-->
+		<link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+		<!-- ui & system scripts -->
+		<!-- //TODO enable merge script and css-->
+		<script src="/js/app.js"></script>
+		<style type="text/css">
+			.type-welcome a.home-link div.version {
+				background: #666;
+				color: #fff;
+			}
+		</style>
+		
+	</head>
+	<body>
+		<div id="welcome" data-role="page" class="type-welcome">
+			<a class="home-link" href="#desktop">
+				<div>&nbsp;</div>
+				<div class="version">
+					<span data-lang="true">Model</span> : <span id="pmodel"></span><br />
+					<span data-lang="true">FW Ver</span> : <span id="firmware"></span><br />
+					<span data-lang="true">APP Ver</span> : <span>2.0.0.0</span><br />
+					<span data-lang="true">&copy;</span>
+					<span>www.di-o.com</span>
+					
+				</div>
+				<div class="logo"></div>
+			</a>
+		</div>
+		<div id="desktop" data-role="page">
+			<div data-role="header" data-theme="a" class="ui-header ui-bar-a" role="banner">
+				<h1 id="homename" data-role="heading">easylink</h1>
+			</div>
+			<div class="dashboard">
+				<div class="box"><a href="/front/home.html"><span class="icon-home icon"></span></a><span class="label" data-lang="true">My Home</span></div>
+				<div class="box"><a href="/front/scens.html"><span class="icon-coffee icon"></span></a><span class="label" data-lang="true">Scenarios</span></div>
+				<div class="box"><a href="/front/cameras.html"><span class="icon-webcam icon"></span></a><span class="label" data-lang="true">Cameras</span></div>
+				<div class="box"><a href="/front/thermal.html"><span class="icon-thermal icon"></span></a><span class="label" data-lang="true">Thermal</span></div>
+				<div class="box"><a href="/front/overview.html"><span class="icon-search icon"></span></a><span class="label" data-lang="true">Overview</span></div>
+				<div class="box"><a href="/front/test_battery.html"><span class="icon-battery icon"></span></a><span class="label" data-lang="true">Batteries</span></div>
+				<div class="box"><a href="/front/meteo.html"><span class="icon-weather icon"></span></a><span class="label" data-lang="true">Weather</span></div>
+				
+				<div class="box el-only-pro"><a href="/front/links.html"><span class="icon-links icon"></span></a><span class="label" data-lang="true">Links</span></div>
+				<div class="box"><a href="#welcome"><span class="icon-wireless-router icon"></span></a><span class="label" data-lang="true">About</span></div>
+				<div class="box"><a href="#"><span class="icon-logout icon"></span></a><span class="label" data-lang="true">Logout</span></div>
+			</div>
+			<div id="info"></div>
+						<div data-role="footer" data-position="fixed" data-theme="c" class="footer-content" data-tap-toggle="false">
+				<div class="bottom-navbar" data-role="navbar" data-iconpos="top" data-theme="c">
+					<ul>
+						<li><a href="/#desktop" class="navbar-home" data-lang="true" data-icon="home">Home</a></li>
+						<li><a href="/front/home.html" class="navbar-room" data-lang="true" data-icon="bars">Rooms</a></li>
+						<li class="el-only-pro"><a href="/front/favorites.html" class="navbar-favorite" data-lang="true" data-icon="star">Favorites</a></li>
+						<li class="el-only-lite"><a href="/front/thermal.html" class="navbar-thermal" data-lang="true" data-icon="info">Thermostat</a></li>
+						<li><a href="/setup/" class="navbar-setting" data-lang="true" data-icon="gear">Settings</a></li>
+					</ul>
+				</div>
+			</div>
+
+		</div>
+		<script>
+			UI.setActiveNavbar('home');
+			UI.desktop('.dashboard');
+			$(function() {
+				if (location.hash == '') {
+					EDS.delay(function() {
+						location.hash = '#desktop';
+					}, 800);
+				}
+			});
+		</script>
+		<script>
+			(function() {
+				$('a.home-link img').css('verticle-align', 'middle');
+				$(window).resize(function() {
+					var h = $(window).height();
+					$('a.home-link').height(h);
+				});
+				$(function() {
+					$(window).resize();
+				});
+				var fwversion = EDS._webappinit.version;
+				$("#firmware").html(fwversion);
+				var pmodel = getProductModel(EDS.getinit('productmodel'));
+				$("#pmodel").html(pmodel);
+				var homename = EDS.gate.config('homename');
+				$("#homename").text(EDS.decodeString(homename));
+			})();
+		</script>
+		<script src="js/jquery-ui.min.js"></script>
+		<script src="js/jquery.ui.touch-punch.min.js"></script>
+		<script>
+			UI.about.init();
+		</script>
+	</body>
+</html>

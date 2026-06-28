@@ -1,0 +1,21 @@
+{
+    "_comment": "Template mapping for anonymize.py. Edit values to match your own HomeBox; keys are what you want to redact. Long keys are substituted first to avoid substring collisions. Names with both underscore and space variants must be listed twice if both appear in your dumps.",
+
+    "room_names": {
+        "Master_Bedroom_Old_Name": "Master_Bedroom",
+        "Master Bedroom Old Name": "Master Bedroom"
+    },
+
+    "device_ids": {
+        "REAL10HEXID01": "AABBCC0001"
+    },
+
+    "device_names": {
+        "Real_Shutter_Name":  "Street_Shutter",
+        "Real Shutter Name":  "Street Shutter"
+    },
+
+    "scene_names": {
+        "My_Custom_Scene": "Demo Scene 1"
+    }
+}

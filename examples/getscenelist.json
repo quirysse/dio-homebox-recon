@@ -1,0 +1,59 @@
+{
+  "data": {
+    "scenes": [
+      {
+        "sid": 2,
+        "en": 1,
+        "name": "01-Ouvrir_rue"
+      },
+      {
+        "sid": 3,
+        "en": 1,
+        "name": "02-Off_Ambiance"
+      },
+      {
+        "sid": 4,
+        "en": 1,
+        "name": "02-On_Ambiance"
+      },
+      {
+        "sid": 5,
+        "en": 0,
+        "name": "03-0FF_(1)"
+      },
+      {
+        "sid": 6,
+        "en": 0,
+        "name": "03-ON_(1)"
+      },
+      {
+        "sid": 7,
+        "en": 1,
+        "name": "04-Ouvrir_Garden"
+      },
+      {
+        "sid": 8,
+        "en": 0,
+        "name": "05-Niv_0_Fermer"
+      },
+      {
+        "sid": 9,
+        "en": 0,
+        "name": "06-Niv_1_Fermer"
+      },
+      {
+        "sid": 10,
+        "en": 0,
+        "name": "07_-_Ouvrir_Volets"
+      },
+      {
+        "sid": 1,
+        "en": 1,
+        "name": "01-Fermer_rue"
+      }
+    ],
+    "update_time": 0
+  },
+  "error": 0,
+  "message": "SUCCESS"
+}

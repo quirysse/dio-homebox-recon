@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# Local mappings should never leak real data
+local-mapping*.json
+*.private.json
+
+# Build artifacts
+dist/
+build/

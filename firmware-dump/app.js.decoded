@@ -1,0 +1,4 @@
+/*!
+ * EASYLINK Application Loader
+ */
+var SERVER_URL="/";var API_HANDLER="/cgi-bin/api.cgi";if(SERVER_URL=="/"){SERVER_URL=(function(a){return a.protocol+"//"+a.hostname+(a.port?(":"+a.port):"")})(window.location)}function loadcss(a){if(a instanceof Array){for(var b in a){loadcss(a[b])}}else{var d=SERVER_URL+"/css/"+a+".css";var c=document.createElement("link");c.setAttribute("rel","stylesheet");c.setAttribute("type","text/css");c.setAttribute("href",d);if(typeof c!="undefined"){document.getElementsByTagName("head")[0].appendChild(c)}}}function loadjs(a){if(a instanceof Array){for(var b in a){loadjs(a[b])}}else{var c=SERVER_URL+"/js/"+a+".js";document.writeln("<script type='text/javascript' src='"+c+"'><\/script>")}}function appinit(){loadcss(["jquery.mobile-1.3.2.min","easylink-ui","theme"]);loadjs(["jquery-1.9.1.min","underscore-min","md5","jquery.cookie","purl","easylink","device","jquery.validate.min","jquery.mobile-1.3.2.min"])}appinit();

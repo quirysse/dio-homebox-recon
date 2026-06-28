@@ -1,0 +1,16 @@
+{
+  "data": {
+    "lang": "AUTO",
+    "version": "2.4.3",
+    "builddate": "Nov 16 2018",
+    "productmodel": "1208A",
+    "limits": {
+      "MAX_ROOMS": 12,
+      "MAX_DEVICES": 64,
+      "MAX_SCENES": 10,
+      "MAX_CAMERAS": 6
+    }
+  },
+  "error": 0,
+  "message": "SUCCESS"
+}
